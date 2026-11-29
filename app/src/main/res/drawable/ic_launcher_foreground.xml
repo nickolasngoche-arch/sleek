@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing Sun -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,25C42.95,25 34,33.95 34,45C34,56.05 42.95,65 54,65C65.05,65 74,56.05 74,45C74,33.95 65.05,25 54,25Z" />
+
+    <!-- Cloud layers cutting across the sun -->
+    <path
+        android:fillColor="#92400E"
+        android:pathData="M30,48C35,46 42,50 50,47C58,44 68,50 78,46C82,44 88,48 90,52C80,54 30,54 30,48Z" />
+
+    <!-- Dark Nature Hills / Mountains and cloud base at bottom -->
+    <path
+        android:fillColor="#1C1917"
+        android:pathData="M0,72C15,64 35,76 54,68C73,60 92,72 108,66V108H0V72Z" />
+</vector>
